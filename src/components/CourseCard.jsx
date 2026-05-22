@@ -1,3 +1,5 @@
+import React from "react";
+
 function CourseCard({ course }) {
     console.log(`Course card rendered for ${course.title}`);
 
